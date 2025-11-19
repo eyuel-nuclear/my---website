@@ -1,0 +1,179 @@
+*{
+  margin:0;
+  padding:0;
+  box-sizing:border-box;
+  font-family:Arial, sans-serif;
+}
+
+body{
+  background:#0a0f24;
+  color:white;
+}
+
+/* NAVBAR */
+.navbar{
+  position:fixed;
+  top:0;
+  width:100%;
+  padding:20px 40px;
+  display:flex;
+  justify-content:space-between;
+  align-items:center;
+  background:#0c1026;
+  z-index:100;
+  transition:0.3s;
+}
+
+.navbar.sticky{
+  background:#000715;
+  box-shadow:0 4px 20px rgba(0,0,0,0.5);
+}
+
+.logo{
+  color:gold;
+  font-size:24px;
+  font-weight:bold;
+}
+
+.nav-links{
+  list-style:none;
+  display:flex;
+  gap:30px;
+}
+
+.nav-links a{
+  color:white;
+  text-decoration:none;
+  font-weight:bold;
+}
+
+.nav-links a:hover,
+.active{
+  color:gold;
+}
+
+.menu-btn{
+  display:none;
+  color:white;
+  font-size:28px;
+  cursor:pointer;
+}
+
+/* HERO */
+.hero{
+  height:100vh;
+  background:linear-gradient(#000000a0,#000000a0), url('goldbg.jpg');
+  background-size:cover;
+  background-position:center;
+  display:flex;
+  justify-content:center;
+  align-items:center;
+  text-align:center;
+  padding:20px;
+}
+
+.hero h1{
+  font-size:50px;
+}
+
+.gold{
+  color:gold;
+}
+
+.btn{
+  padding:12px 30px;
+  border-radius:5px;
+  font-weight:bold;
+  text-decoration:none;
+}
+
+.gold-btn{
+  background:gold;
+  color:black;
+}
+
+.gold-btn:hover{
+  background:white;
+}
+
+/* SKILLS */
+.skills-page{
+  padding:120px 20px;
+  text-align:center;
+}
+
+.skill-cards{
+  display:grid;
+  grid-template-columns:repeat(auto-fit,minmax(250px,1fr));
+  gap:20px;
+  margin-top:40px;
+}
+
+.skill-card{
+  background:#11172e;
+  padding:20px;
+  border-radius:10px;
+  box-shadow:0 0 10px rgba(255,215,0,0.1);
+  transition:0.3s;
+}
+
+.skill-card:hover{
+  transform:translateY(-5px);
+}
+
+/* CONTACT */
+.contact-page{
+  padding:120px 20px;
+  text-align:center;
+}
+
+.contact-form{
+  max-width:400px;
+  margin:auto;
+  display:flex;
+  flex-direction:column;
+  gap:15px;
+}
+
+.contact-form input,
+.contact-form textarea{
+  padding:12px;
+  border:none;
+  border-radius:5px;
+}
+
+/* ANIMATION */
+.animate{
+  opacity:0;
+  transform:translateY(40px);
+  animation:fadeup 1s forwards;
+}
+
+@keyframes fadeup{
+  to{
+    opacity:1;
+    transform:translateY(0);
+  }
+}
+
+/* RESPONSIVE */
+@media(max-width:768px){
+  .menu-btn{
+    display:block;
+  }
+  .nav-links{
+    display:none;
+    position:absolute;
+    top:70px;
+    right:20px;
+    background:#0c1026;
+    padding:20px;
+    border-radius:10px;
+    flex-direction:column;
+    gap:20px;
+  }
+  .nav-links.open{
+    display:flex;
+  }
+}
+
